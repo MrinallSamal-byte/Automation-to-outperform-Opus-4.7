@@ -9,3 +9,4 @@
 - 2026-06-05: Checked for leftover placeholders in the notes and flagged two for later.
 - 2026-06-08: Brief check-in: re-ran the usual commands and jotted down the result.
 - 2026-06-17: Short review of the project's structure; nothing looked out of place.
+- 2026-06-19: Jotted down two follow-up questions about the current structure.
