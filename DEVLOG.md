@@ -10,3 +10,4 @@
 - 2026-06-08: Brief check-in: re-ran the usual commands and jotted down the result.
 - 2026-06-17: Short review of the project's structure; nothing looked out of place.
 - 2026-06-19: Jotted down two follow-up questions about the current structure.
+- 2026-06-23: Brief session: organised notes and noted what to pick up next.
