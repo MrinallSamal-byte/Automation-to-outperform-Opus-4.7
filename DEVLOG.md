@@ -11,3 +11,4 @@
 - 2026-06-17: Short review of the project's structure; nothing looked out of place.
 - 2026-06-19: Jotted down two follow-up questions about the current structure.
 - 2026-06-23: Brief session: organised notes and noted what to pick up next.
+- 2026-06-29: Took a quick look at recent activity to decide what to do next.
