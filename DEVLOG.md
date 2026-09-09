@@ -14,3 +14,4 @@
 - 2026-06-29: Took a quick look at recent activity to decide what to do next.
 - 2026-10-16: Added a reminder to test the happy path again after the next change.
 - 2026-12-31: finished the documentation tidy-up and called it done.
+- 2026-09-09: Skimmed the project layout after a short break and listed the next small tasks.
